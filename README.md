@@ -2,7 +2,7 @@
 
 **A C++20 limit order book and matching engine with nanosecond-level latency benchmarking and real NASDAQ market data replay.**
 
-**Author:** Ayush Sheta · [github.com/Ayushsheta2005](https://github.com/Ayushsheta2005)
+**Authors:** Ayush Sheta · [github.com/Ayushsheta2005](https://github.com/Ayushsheta2005) and Shivam Gupta · [github.com/loser2208](https://github.com/loser2208)
 
 ---
 

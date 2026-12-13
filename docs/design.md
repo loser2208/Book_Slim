@@ -1,6 +1,6 @@
 # MarketSim Architecture
 
-**Author:** Ayush Sheta · [github.com/Ayushsheta2005](https://github.com/Ayushsheta2005)
+**Authors:** Ayush Sheta · [github.com/Ayushsheta2005](https://github.com/Ayushsheta2005) and Shivam Gupta · [github.com/loser2208](https://github.com/loser2208)
 
 ---
 
