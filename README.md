@@ -163,7 +163,7 @@ marketsim/
 ├── scripts/
 │   └── run_all.sh                    ← One-shot build + test + benchmark
 ├── CMakeLists.txt
-└── LICENSE                           ← MIT, Ayush Sheta 2026
+└── LICENSE                           ← MIT, Ayush Sheta and Shivam Gupta 2026
 ```
 
 ---
@@ -192,4 +192,4 @@ See [`results/`](results/) for raw trial data, environment details, and methodol
 
 ## License
 
-MIT © 2026 Ayush Sheta — [github.com/Ayushsheta2005](https://github.com/Ayushsheta2005)
+MIT © 2026 Ayush Sheta and Shivam Gupta

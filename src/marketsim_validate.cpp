@@ -1,4 +1,4 @@
-// Copyright 2026 Ayush Sheta (https://github.com/Ayushsheta2005)
+// Copyright 2026 Ayush Sheta (https://github.com/Ayushsheta2005) and Shivam Gupta (https://github.com/loser2208)
 // SPDX-License-Identifier: MIT
 
 #include "MarketDataReplay.hpp"
